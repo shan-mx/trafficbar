@@ -1,0 +1,7 @@
+{
+  "name": "trafficbar",
+  "identifier": "io.github.shan-mx.trafficbar",
+  "version": "0.1.0",
+  "out": "build",
+  "i18n": { "dir": "locales", "source": "en" }
+}

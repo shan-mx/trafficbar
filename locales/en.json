@@ -1,0 +1,70 @@
+{
+  "@@locale": "en",
+  "menuOpenPanel": "Open Panel",
+  "openAtLogin": "Open at Login",
+  "quit": "Quit",
+  "refresh": "Refresh",
+  "back": "Back",
+  "loading": "Loading…",
+  "noData": "No data",
+  "openAtLoginFailed": "Couldn't change Open at Login: {error}",
+  "loadFailed": "Couldn't load: {error}",
+  "configError": "Config error: {error}",
+  "databaseError": "Database error: {error}",
+  "peerServerFailed": "Couldn't start the HTTP server: {error}",
+  "collectorStopped": "Collection stopped at {time}: {error}",
+  "@collectorStopped": {
+    "description": "Banner when polling the mihomo controller fails. time is a clock time like 15:04:05.",
+    "placeholders": { "time": { "type": "String" }, "error": { "type": "String" } }
+  },
+  "collectorStoppedLastOK": "Collection stopped at {time}: {error}. Last success at {lastOK}",
+  "@collectorStoppedLastOK": {
+    "placeholders": { "time": { "type": "String" }, "error": { "type": "String" }, "lastOK": { "type": "String" } }
+  },
+  "peerUnreachable": "Can't reach {device}: {error}",
+  "@peerUnreachable": {
+    "placeholders": { "device": { "type": "String" }, "error": { "type": "String" } }
+  },
+  "localReadFailed": "Can't read local data: {error}",
+  "deviceAll": "All",
+  "deviceLocal": "This Device",
+  "periodLabel": "Period",
+  "periodToday": "Today",
+  "periodMonth": "This Month",
+  "periodLastMonth": "Last Month",
+  "groupLabel": "Group",
+  "groupPolicy": "Policy",
+  "groupHost": "Host",
+  "groupProcess": "Process",
+  "byPolicy": "By Policy",
+  "byHost": "By Host",
+  "byProcess": "By Process",
+  "setupTitle": "Connect to mihomo",
+  "setupHint": "Enable the External Controller in your proxy client, then enter its address and secret.",
+  "setupAddress": "Address",
+  "setupSecret": "Secret",
+  "setupSecretPlaceholder": "Leave empty if none",
+  "setupConnect": "Connect",
+  "setupConnecting": "Connecting…",
+  "setupAddressRequired": "Enter an address",
+  "setupWrongSecret": "Incorrect secret",
+  "setupConnectFailed": "Couldn't connect. Make sure the External Controller is enabled and the address is correct: {error}",
+  "setupSaveFailed": "Couldn't save the config: {error}",
+  "statTotal": "Total",
+  "statDownload": "Download",
+  "statUpload": "Upload",
+  "statRequests": "Requests",
+  "legendProxy": "Proxy {bytes}",
+  "legendDirect": "Direct {bytes}",
+  "chartLabel": "Traffic",
+  "requestCount": "{count, plural, one {# request} other {# requests}}",
+  "@requestCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "itemOther": "Other",
+  "itemUnknown": "Unknown",
+  "itemSource": "Source {ip}",
+  "@itemSource": {
+    "description": "Traffic from another device on the LAN with no process name; ip is its address."
+  }
+}
